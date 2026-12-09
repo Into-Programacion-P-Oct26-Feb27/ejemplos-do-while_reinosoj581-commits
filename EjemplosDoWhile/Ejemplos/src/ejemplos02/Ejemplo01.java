@@ -29,7 +29,7 @@ public class Ejemplo01 {
         String informe = "";
         do {
             //informe = String.format("%s%d\n", informe, contador);
-            informe = String.format("%d\n", contador);
+            //informe = String.format("%d\n", contador);
             
             suma = suma + contador;
             
@@ -43,7 +43,10 @@ public class Ejemplo01 {
 }
 
 /*
-1) informe:
+1) informe: toma lo que ya habia en informe y lo añade a contador con 
+salto de linea 
 
-2) informe:
+2) informe: no incluye el informe anterior y en cada avuelta remplaza el 
+contenido por el numero actual
+
 */
