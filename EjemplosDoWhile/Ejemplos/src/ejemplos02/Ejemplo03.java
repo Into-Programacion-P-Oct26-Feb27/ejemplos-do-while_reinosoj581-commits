@@ -10,7 +10,7 @@ import java.util.Scanner;
 
 /**
  *
- * @author reroes
+ 0* @author reroes
  */
 public class Ejemplo03 {
 
@@ -27,6 +27,9 @@ public class Ejemplo03 {
             System.out.println("Ingrese calificaciones");
             nota = entrada.nextDouble();
             
+           sumaNotas = sumaNotas + nota;
+           cadenaFinal = String.format("%s%.2f\n", cadenaFinal, nota);
+            
             
             System.out.println("Ingrese (-111) si desea salir del ciclo ");
             salida = entrada.nextInt();
@@ -37,6 +40,9 @@ public class Ejemplo03 {
 
         } while (bandera); // (bandera==true)
         
+        cadenaFinal = String.format("%sSuma total de notas: %.2f\n", cadenaFinal
+        , sumaNotas);
+        System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
         
         System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
     }
